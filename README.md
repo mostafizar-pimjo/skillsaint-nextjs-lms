@@ -45,6 +45,10 @@ Step-by-step setup and customization guides to help you launch and scale efficie
 
 ## Update Logs
 
+Version 1.1.1 - [Dec 22, 2026]
+
+- upgrade dependencies (`next` 16.5.3, `framer-motion` 15.0.3, `typescript` 6.0.3, and other packages)
+
 Version 1.1.0 - [Nov 16, 2026]
 
 - upgrade dependencies
